@@ -1,7 +1,7 @@
 # The Exynos 9810 MFC (hardware video codec) firmware (prebuilt, Samsung's)
 
 NOTICE. Samsung's MFC firmware image, `/vendor/firmware/mfc_fw.bin` of the phone's Android. It belongs to its owners and
-is not licensed by this repository. Not kept in this repository: only this README and `SHA256SUMS` are tracked.
+is not licensed by this repository. In this repository, unchanged, beside `SHA256SUMS` (again since 20 Dec 2026): `tools/fetch-firmware.sh --check` verifies it.
 
 Source: FloydROM T Build 22 for the Exynos 9810 (`floyd/device/common/vendor/firmware/mfc_fw.bin`), the same file for
 starlte, star2lte and crownlte. `userland/build.sh DEVICE=star2lte` puts it in `fw/`, where
